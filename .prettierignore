@@ -1,0 +1,7 @@
+node_modules
+dist
+build
+.cache
+package-lock.json
+logs
+.system_generated
